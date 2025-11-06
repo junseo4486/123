@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background:#f5f5f5; }
+.container { max-width:600px; margin:20px auto; padding:10px; }
+input, button { display:block; width:100%; margin:5px 0; padding:8px; }
+button { cursor:pointer; background:#4CAF50; color:white; border:none; border-radius:5px; }
+button:hover { background:#45a049; }
+.school-card { background:white; padding:10px; margin:10px 0; border-radius:5px; box-shadow:0 1px 4px rgba(0,0,0,0.2); }
